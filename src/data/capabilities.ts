@@ -1,0 +1,147 @@
+export interface Capability {
+  id: string;
+  title: string;
+  titleBn: string;
+  category: 'Offensive Security' | 'Defense & Hardening' | 'Forensics & Recovery' | 'VIP Retainer';
+  categoryBn: string;
+  threatLevel: 'CRITICAL' | 'HIGH' | 'MAXIMUM' | 'SOVEREIGN';
+  tagline: string;
+  taglineBn: string;
+  description: string;
+  descriptionBn: string;
+  techniques: string[];
+  techniquesBn: string[];
+  deliverables: string[];
+  deliverablesBn: string[];
+  icon: string;
+  accent: 'cyan' | 'crimson' | 'emerald';
+}
+
+export const CAPABILITIES: Capability[] = [
+  {
+    id: 'web-app-pentest',
+    title: 'Web & App Penetration Testing',
+    titleBn: 'ওয়েব ও অ্যাপ পেনিট্রেশন টেস্টিং',
+    category: 'Offensive Security',
+    categoryBn: 'অফেন্সিভ সিকিউরিটি',
+    threatLevel: 'CRITICAL',
+    tagline: 'Full-stack vulnerability hunting & exploit validation',
+    taglineBn: 'ফুল-স্ট্যাক ভালনারেবিলিটি হান্টিং ও এক্সপ্লয়েট ভ্যালিডেশন',
+    description: 'Black-box and grey-box offensive assessments uncovering business logic flaws, zero-days, API vulnerabilities, and authentication bypasses with verifiable exploit proofs.',
+    descriptionBn: 'ব্ল্যাক-বক্স এবং গ্রে-বক্স নিরীক্ষার মাধ্যমে বিজনেস লজিক ত্রুটি, জিরো-ডে, এপিআই দুর্বলতা এবং অথেনটিকেশন বাইপাস উদঘাটন ও প্রুফ-অব-কনসেপ্ট এক্সপ্লয়েট তৈরি।',
+    techniques: ['OWASP Top 10 + API', 'Zero-Day Discovery', 'Auth Bypass Chains', 'GraphQL & Microservices'],
+    techniquesBn: ['ওভাস্প টপ ১০ + এপিআই', 'জিরো-ডে অনুসন্ধান', 'অথ বাইপাস চেইন', 'গ্রাফকিউএল ও মাইক্রোসার্ভিসেস'],
+    deliverables: ['Executive Risk Summary', 'Proof-of-Concept Exploit Scripts', 'Remediation Source Code Guidance'],
+    deliverablesBn: ['এক্সিকিউটিভ রিস্ক রিপোর্ট', 'প্রুফ-অব-কনসেপ্ট এক্সপ্লয়েট স্ক্রিপ্ট', 'সরাসরি সোর্স কোড ফিক্স নির্দেশনা'],
+    icon: 'ShieldAlert',
+    accent: 'crimson',
+  },
+  {
+    id: 'red-team-intrusion',
+    title: 'Red Team & Network Intrusion Simulation',
+    titleBn: 'রেড টিম ও নেটওয়ার্ক অনুপ্রবেশ সিমুলেশন',
+    category: 'Offensive Security',
+    categoryBn: 'অফেন্সিভ সিকিউরিটি',
+    threatLevel: 'MAXIMUM',
+    tagline: 'Adversarial simulation & evasive perimeter breach',
+    taglineBn: 'আসল হ্যাকারদের মতো অ্যাডভার্সারিয়াল সিমুলেশন ও পেরিমিটার ভেদ',
+    description: 'Emulating nation-state and advanced persistent threat (APT) actor tactics. Full-spectrum physical, network, active directory, and EDR/SIEM bypass engagements.',
+    descriptionBn: 'উন্নত সাইবার হুমকি (APT) গ্রুপের কৌশল অনুকরণ করে অ্যাক্টিভ ডিরেক্টরি ডোমেন টেকওভার, EDR/SIEM ফাঁকি এবং নেটওয়ার্কের ভেতরে গভীর অনুপ্রবেশ পরীক্ষা।',
+    techniques: ['C2 Infrastructure Deployment', 'EDR/XDR Evasion', 'Active Directory Domain Takeover', 'Lateral Movement'],
+    techniquesBn: ['C2 ইনফ্রাস্ট্রাকচার স্থাপন', 'EDR/XDR ফাঁকি', 'অ্যাক্টিভ ডিরেক্টরি টেকওভার', 'ল্যাটারাল মুভমেন্ট'],
+    deliverables: ['Tactical Timeline Telemetry', 'Blue Team Detection Gaps Report', 'Compromise Impact Dossier'],
+    deliverablesBn: ['ট্যাকটিক্যাল টাইমলাইন টেলিমেট্রি', 'ব্লু টিম ডিটেকশন গ্যাপস রিপোর্ট', 'কম্প্রোমাইজ ইমপ্যাক্ট ডসিয়ার'],
+    icon: 'Crosshair',
+    accent: 'crimson',
+  },
+  {
+    id: 'osint-social-engineering',
+    title: 'Social Engineering & OSINT Audits',
+    titleBn: 'সোশ্যাল ইঞ্জিনিয়ারিং ও ওপেন সোর্স ইন্টেলিজেন্স',
+    category: 'Offensive Security',
+    categoryBn: 'অফেন্সিভ সিকিউরিটি',
+    threatLevel: 'HIGH',
+    tagline: 'Deep digital footprint analysis & psychological vector testing',
+    taglineBn: 'গভীর ডিজিটাল ফুটপ্রিন্ট বিশ্লেষণ ও মানসিক ভেক্টর নিরীক্ষা',
+    description: 'Exhaustive open-source intelligence gathering across deep web, dark net, and public repositories paired with multi-vector spear-phishing and vishing simulations.',
+    descriptionBn: 'ডার্কওয়েব এবং ডিপওয়েব জুড়ে ডেটা লিক ও এক্সিকিউটিভ প্রোফাইলিং এর সাথে বহুমুখী ফিশিং ও সোশ্যাল ইঞ্জিনিয়ারিং অডিট।',
+    techniques: ['Deep & Dark Web Recon', 'Executive Identity Profiling', 'Spear-Phishing Campaigns', 'Credential Leak Audits'],
+    techniquesBn: ['ডিপ ও ডার্কওয়েব রিকন', 'ভিআইপি আইডেন্টিটি প্রোফাইলিং', 'স্পিয়ার-ফিশিং ক্যাম্পেইন', 'ক্রেডেনশিয়াল লিক অডিট'],
+    deliverables: ['Corporate Exposure Dossier', 'Employee Susceptibility Heatmap', 'OpSec De-anonymization Guide'],
+    deliverablesBn: ['কর্পোরেট এক্সপোজার ডসিয়ার', 'কর্মী সংবেদনশীলতা হিটম্যাপ', 'অপসেক হার্ডেনিং গাইড'],
+    icon: 'Radar',
+    accent: 'cyan',
+  },
+  {
+    id: 'malware-reverse-eng',
+    title: 'Malware Analysis & Reverse Engineering',
+    titleBn: 'ম্যালওয়্যার বিশ্লেষণ ও রিভার্স ইঞ্জিনিয়ারিং',
+    category: 'Forensics & Recovery',
+    categoryBn: 'ফরেনসিক্স ও রিকভারি',
+    threatLevel: 'CRITICAL',
+    tagline: 'Deep binary inspection & payload neutralization',
+    taglineBn: 'বাইনারি সোর্স বিশ্লেষণ ও পেলোড নিষ্ক্রিয়করণ',
+    description: 'Disassembling suspected malicious executables, ransomware, obfuscated scripts, and rootkits within air-gapped sandboxes to extract IoCs, C2 domains, and encryption keys.',
+    descriptionBn: 'র‌্যানসমওয়্যার, রুটকিট এবং সন্দেহভাজন ক্ষতিকারক বাইনারি বিচ্ছিন্ন করে স্যান্ডবক্সে বিশ্লেষণ এবং C2 ডোমেইন ও ডিক্রিপশন কি উদ্ধার।',
+    techniques: ['Static/Dynamic Disassembly', 'Anti-Debugging Bypass', 'De-obfuscation & Decryption', 'YARA Rule Authoring'],
+    techniquesBn: ['স্ট্যাটিক ও ডায়নামিক ডিসঅ্যাসেম্বলি', 'অ্যান্টি-ডিবাগিং বাইপাস', 'ডিক্রিপশন ও ডি-অবফাসকেশন', 'YARA রুল তৈরি'],
+    deliverables: ['Threat Vector Attribution', 'YARA/Sigma Detection Rules', 'Payload Behavioral Report'],
+    deliverablesBn: ['থ্রেট অ্যাট্রিবিউশন ডসিয়ার', 'YARA ও Sigma ডিটেকশন রুলস', 'পেলোড আচরণ বিশ্লেষণ'],
+    icon: 'Binary',
+    accent: 'emerald',
+  },
+  {
+    id: 'incident-response',
+    title: 'Incident Response & Breach Containment',
+    titleBn: 'ইনসিডেন্ট রেসপন্স ও ব্রিচ নিয়ন্ত্রণ',
+    category: 'Forensics & Recovery',
+    categoryBn: 'ফরেনসিক্স ও রিকভারি',
+    threatLevel: 'MAXIMUM',
+    tagline: 'Rapid breach containment & live forensic investigation',
+    taglineBn: 'তাত্ক্ষণিক সাইবার আক্রমণ নিয়ন্ত্রণ ও লাইভ ফরেনসিক',
+    description: 'Emergency 24/7 tactical deployment to isolate compromised endpoints, sever adversary command-and-control channels, preserve digital evidence, and recover hijacked assets.',
+    descriptionBn: 'জরুরি ২৪/৭ ব্যবস্থা: আক্রান্ত সার্ভার তাৎক্ষণিক আইসোলেট করা, হ্যাকারদের সংযোগ বিচ্ছিন্ন করা, মেমোরি ফরেনসিক এবং আপোষহীন প্রমাণ সংরক্ষণ।',
+    techniques: ['Memory Dump Forensics', 'Log Correlation & Triage', 'C2 Severing & Threat Eviction', 'Chain of Custody Tracking'],
+    techniquesBn: ['মেমোরি ডাম্প ফরেনসিক্স', 'লগ কোরিলেশন ও ট্রায়াজ', 'C2 কানেকশন বিচ্ছিন্নকরণ', 'ডিজিটাল এভিডেন্স চেইন'],
+    deliverables: ['Root-Cause Analysis', 'Attack Vector Reconstruction', 'Regulatory Audit Artifacts'],
+    deliverablesBn: ['রুট-কজ বিশ্লেষণ রিপোর্ট', 'আক্রমণ পুনর্গঠন চিত্র', 'অডিট কমপ্লায়েন্স রিপোর্ট'],
+    icon: 'Flame',
+    accent: 'crimson',
+  },
+  {
+    id: 'zero-trust-architecture',
+    title: 'Custom Security Architecture & Zero-Trust',
+    titleBn: 'কাস্টম জিরো-ট্রাস্ট সিকিউরিটি আর্কিটেকচার',
+    category: 'Defense & Hardening',
+    categoryBn: 'ডিফেন্স ও হার্ডেনিং',
+    threatLevel: 'HIGH',
+    tagline: 'End-to-end infrastructure hardening & cryptographic isolation',
+    taglineBn: 'সম্পূর্ণ অবকাঠামো সুরক্ষিতকরণ ও ক্রিপ্টোগ্রাফিক আইসোলেশন',
+    description: 'Architecting resilient defense perimeters, continuous mutual TLS authentication, micro-segmentation, and hardware security modules (HSM) for high-stakes enterprises.',
+    descriptionBn: 'সংবেদনশীল প্রতিষ্ঠানের জন্য মিউচুয়াল টিএলএস (mTLS), মাইক্রো-সেগমেন্টেশন এবং ক্লাউড আইএএম এর মাধ্যমে অভেদ্য জিরো-ট্রাস্ট ডিফেন্স গঠন।',
+    techniques: ['Micro-segmentation', 'mTLS & Hardware Key Auth', 'Immutable Audit Trails', 'Cloud IAM Hardening'],
+    techniquesBn: ['মাইক্রো-সেগমেন্টেশন', 'mTLS ও হার্ডওয়্যার কি অথ', 'অপরিবর্তনীয় অডিট ট্রেইল', 'ক্লাউড IAM হার্ডেনিং'],
+    deliverables: ['Hardened Terraform Blueprints', 'Cryptographic Key Policy', 'Compliance Verification (SOC2/ISO)'],
+    deliverablesBn: ['হার্ডেনড টেরাফর্ম ব্লুপ্রিন্ট', 'ক্রিপ্টোগ্রাফিক কি নীতিমালা', 'কমপ্লায়েন্স সার্টিফিকেশন গাইড'],
+    icon: 'Cpu',
+    accent: 'emerald',
+  },
+  {
+    id: 'vip-private-consulting',
+    title: 'Private VIP Cybersecurity Retainer',
+    titleBn: 'প্রাইভেট ভিআইপি সাইবার রিটেইনার',
+    category: 'VIP Retainer',
+    categoryBn: 'ভিআইপি রিটেইনার',
+    threatLevel: 'SOVEREIGN',
+    tagline: '24/7 dedicated tactical protection & bespoke clandestine security',
+    taglineBn: '২৪/৭ সার্বক্ষণিক ব্যক্তিগত ডিজিটাল প্রটেকশন ও গোপনীয় নিরাপত্তা',
+    description: 'Discreet, high-touch personal security detail for family offices, high-net-worth founders, political figures, and crypto protocols requiring perpetual offensive supervision.',
+    descriptionBn: 'উচ্চমর্যাদাসম্পন্ন পরিবার, ক্রিপ্টো প্রোটোকল ও শীর্ষ নির্বাহীদের ব্যক্তিগত ডিভাইস, গোপনীয় যোগাযোগ এবং পরিবারের সার্বক্ষণিক ডিজিটাল নিরাপত্তা।',
+    techniques: ['Private Encrypted Comms Setup', 'Burner Device Hardening', 'Continuous Threat Radar', 'Direct Signal/Matrix Hotline'],
+    techniquesBn: ['এনক্রিপ্টেড কমস সেটআপ', 'বার্নার ডিভাইস হার্ডেনিং', 'সার্বক্ষণিক থ্রেট রাডার', 'ডিরেক্ট সিগন্যাল হটলাইন'],
+    deliverables: ['Dedicated Lead Principal On-Call', 'Quarterly Black-Box Stings', 'Real-Time Threat Advisories'],
+    deliverablesBn: ['ডেডিকেটেড প্রিন্সিপাল অন-কল', 'ত্রৈমাসিক ব্ল্যাক-বক্স টেস্ট', 'রিয়েল-টাইম থ্রেট অ্যালার্ট'],
+    icon: 'Crown',
+    accent: 'cyan',
+  },
+];
